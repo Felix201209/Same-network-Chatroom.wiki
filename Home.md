@@ -16,7 +16,6 @@ Welcome to the Same-network Chatroom documentation! This is a full-featured LAN 
 
 ```bash
 cd Chatroom_Github
-unzip node_modules.zip
 npm start
 ```
 
