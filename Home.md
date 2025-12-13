@@ -43,7 +43,7 @@ Then access:
 
 ## 📝 Language Support
 
-Currently supports both **Chinese** and **English**!.
+Currently supports both **Chinese** and **English**!
 
 ## 🔐 Security Features
 
