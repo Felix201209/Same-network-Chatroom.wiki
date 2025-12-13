@@ -15,23 +15,8 @@ git clone https://github.com/Felixadjasidsa/Same-network-Chatroom.git
 cd Same-network-Chatroom
 ```
 
-## Step 2: Extract Node Modules
 
-The project includes a pre-packaged `node_modules.zip` file to simplify installation.
-
-```bash
-cd Chatroom_Github
-unzip node_modules.zip
-```
-
-If you prefer to install dependencies manually:
-
-```bash
-cd Chatroom_Github
-npm install
-```
-
-## Step 3: Start the Server
+## Step 2: Start the Server
 
 ```bash
 npm start
@@ -43,7 +28,7 @@ Or directly:
 node server/index.js
 ```
 
-## Step 4: Access the Application
+## Step 3: Access the Application
 
 Once the server starts, you'll see output like this:
 
@@ -79,54 +64,7 @@ Replace `192.168.1.100` with your actual server IP address:
 
 ## Finding Your IP Address
 
-### Windows
-```cmd
-ipconfig
-```
-Look for "IPv4 Address" under your active network adapter.
-
-### macOS/Linux
-```bash
-ifconfig
-```
-or
-```bash
-ip addr show
-```
-
-### From the Application
-The login page displays the server IP address automatically for easy sharing with other users.
-
-## Port Configuration
-
-The application uses two ports:
-
-- **Port 3000**: Main chatroom application (customizable via `PORT` environment variable)
-- **Port 8001**: Admin panel (customizable by changing `ADMIN_PORT` in code)
-
-### Changing the Default Port
-
-```bash
-PORT=8080 npm start
-```
-
-## Firewall Configuration
-
-Ensure your firewall allows incoming connections on the configured ports:
-
-### Windows Firewall
-```cmd
-netsh advfirewall firewall add rule name="Chatroom" dir=in action=allow protocol=TCP localport=3000
-```
-
-### Linux (ufw)
-```bash
-sudo ufw allow 3000/tcp
-sudo ufw allow 8001/tcp
-```
-
-### macOS
-System Preferences → Security & Privacy → Firewall → Firewall Options → Add application
+## IP will show up as a counsel message
 
 ## First-Time Setup
 
@@ -234,7 +172,7 @@ npm start
 
 ## Updating
 
-To update to the latest version:
+To update to the latest version (ONLY change the non data files):
 
 ```bash
 git pull origin main
@@ -243,19 +181,6 @@ npm install  # If dependencies changed
 npm start
 ```
 
-**Note**: Your data files will be preserved during updates.
-
-## Backup
-
-To backup your data:
-
-```bash
-# Backup data directory
-cp -r Chatroom_Github/data/ backup-data-$(date +%Y%m%d)/
-
-# Backup uploads
-cp -r Chatroom_Github/uploads/ backup-uploads-$(date +%Y%m%d)/
-```
 
 ## System Requirements
 
