@@ -270,9 +270,3 @@ cp -r Chatroom_Github/uploads/ backup-uploads-$(date +%Y%m%d)/
 - RAM: 1 GB
 - Disk: 1 GB for application + space for uploaded files
 - Network: 1 Gbps LAN
-
-## Next Steps
-
-- Read the [User Guide](User-Guide.md) to learn how to use the chatroom
-- Check the [Admin Guide](Admin-Guide.md) to learn about administration
-- Explore the [Features](Features.md) documentation
