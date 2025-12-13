@@ -60,6 +60,7 @@ Currently supports **Chinese** only. English support is planned for future relea
 - Username: `SuperAdmin`
 - Password: `SuperAdmin@2024`
 - Access: `http://127.0.0.1:3000`
+- It cannot be logged in using other devices other than the device on which the server is built.
 
 ## 🤝 Contributing
 
