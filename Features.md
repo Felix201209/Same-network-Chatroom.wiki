@@ -387,11 +387,11 @@ Built-in multiplayer games to play with friends:
 
 ### Current Support
 - **Chinese (Simplified)**: Full support
-- Interface, messages, and documentation in Chinese
+- **English**: Full support
+- Interface, messages, and documentation in both Chinese and English
 
 ### Future Plans
-- English language support planned
-- Multi-language interface system
+Finalising UI problems
 
 ## 💡 Additional Features
 
