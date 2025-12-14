@@ -63,8 +63,7 @@ Currently supports both **Chinese** and **English**!
 
 ## 🤝 Contributing
 
-This is an open-source project. Contributions are welcome! Please see the Development Page for more information.
-
+This is an open-source project. Contributions are welcome!
 ## 📄 License
 
 This project is licensed under the terms specified in the LICENSE file.
