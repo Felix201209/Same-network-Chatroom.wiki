@@ -4,13 +4,13 @@ Welcome to the Same-network Chatroom documentation! This is a full-featured LAN 
 
 ## 📚 Table of Contents
 
-- [Installation Guide](Installation.md) - How to set up and run the application
-- [Features Overview](Features.md) - Complete list of features
+- [Installation Guide](https://github.com/Felix201209/Same-network-Chatroom/wiki/Installation) - How to set up and run the application
+- [Features Overview](https://github.com/Felix201209/Same-network-Chatroom/wiki/Features) - Complete list of features
 - [Architecture](https://github.com/Felix201209/Same-network-Chatroom/wiki/Architecture) - Technical architecture and design
-- [User Guide](User-Guide.md) - How to use the chatroom as a user
+- [User Guide](https://github.com/Felix201209/Same-network-Chatroom/wiki/User-Guide) - How to use the chatroom as a user
 - [Admin Guide](Admin-Guide.md) - Administration and moderation guide
-- [API Documentation](API-Documentation.md) - Server API reference
-- [Development Guide](Development.md) - For developers wanting to contribute
+
+
 
 ## 🚀 Quick Start
 
