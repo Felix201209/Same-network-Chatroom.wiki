@@ -6,7 +6,7 @@ Welcome to the Same-network Chatroom documentation! This is a full-featured LAN 
 
 - [Installation Guide](Installation.md) - How to set up and run the application
 - [Features Overview](Features.md) - Complete list of features
-- [Architecture](Architecture.md) - Technical architecture and design
+- [Architecture](https://github.com/Felix201209/Same-network-Chatroom/wiki/Architecture) - Technical architecture and design
 - [User Guide](User-Guide.md) - How to use the chatroom as a user
 - [Admin Guide](Admin-Guide.md) - Administration and moderation guide
 - [API Documentation](API-Documentation.md) - Server API reference
