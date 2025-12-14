@@ -8,7 +8,7 @@ Welcome to the Same-network Chatroom documentation! This is a full-featured LAN 
 - [Features Overview](https://github.com/Felix201209/Same-network-Chatroom/wiki/Features) - Complete list of features
 - [Architecture](https://github.com/Felix201209/Same-network-Chatroom/wiki/Architecture) - Technical architecture and design
 - [User Guide](https://github.com/Felix201209/Same-network-Chatroom/wiki/User-Guide) - How to use the chatroom as a user
-- [Admin Guide](Admin-Guide.md) - Administration and moderation guide
+- [Admin Guide](https://github.com/Felix201209/Same-network-Chatroom/wiki/Admin-&-Moderation-Guide) - Administration and moderation guide
 
 
 
