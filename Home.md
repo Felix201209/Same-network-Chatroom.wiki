@@ -15,7 +15,31 @@ Welcome to the Same-network Chatroom documentation! This is a full-featured LAN 
 ## 🚀 Quick Start
 
 ```bash
-cd Chatroom_Github
+# Clone the repository (optional)
+git clone https://github.com/Felix201209/Same-network-Chatroom
+
+# Enter the project folder
+cd your_path/Chatroom_Github
+
+# Download Homebrew
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+# Check Homebrew Version
+brew -v
+
+# Download Node.js
+brew install node
+
+# Check if Node.js is correctly downloaded
+node -v
+npm -v
+
+# Clean Ports
+npm run clean
+
+# Start the server
 npm start
 ```
 
